@@ -1,0 +1,61 @@
+def ones(x):
+    if x == 1: print("One", end=" ")
+    elif x == 2: print("Two", end=" ")
+    elif x == 3: print("Three", end=" ")
+    elif x == 4: print("Four", end=" ")
+    elif x == 5: print("Five", end=" ")
+    elif x == 6: print("Six", end=" ")
+    elif x == 7: print("Seven", end=" ")
+    elif x == 8: print("Eight", end=" ")
+    elif x == 9: print("Nine", end=" ")
+
+def teens(x):
+    if x == 10: print("Ten", end=" ")
+    elif x == 11: print("Eleven", end=" ")
+    elif x == 12: print("Twelve", end=" ")
+    elif x == 13: print("Thirteen", end=" ")
+    elif x == 14: print("Fourteen", end=" ")
+    elif x == 15: print("Fifteen", end=" ")
+    elif x == 16: print("Sixteen", end=" ")
+    elif x == 17: print("Seventeen", end=" ")
+    elif x == 18: print("Eighteen", end=" ")
+    elif x == 19: print("Nineteen", end=" ")
+
+def tens(x):
+    if x == 2: print("Twenty", end=" ")
+    elif x == 3: print("Thirty", end=" ")
+    elif x == 4: print("Forty", end=" ")
+    elif x == 5: print("Fifty", end=" ")
+    elif x == 6: print("Sixty", end=" ")
+    elif x == 7: print("Seventy", end=" ")
+    elif x == 8: print("Eighty", end=" ")
+    elif x == 9: print("Ninety", end=" ")
+
+# Main Program
+num = int(input("Enter a number (0-1000): "))
+
+if num == 0:
+    print("Zero")
+else:
+    # 1. Handle Thousands
+    if num >= 1000:
+        ones(num // 1000)
+        print("Thousand", end=" ")
+        num = num % 1000 # Keeps the remainder (e.g., if 1005, remainder is 5)
+
+    # 2. Handle Hundreds
+    if num >= 100:
+        ones(num // 100)
+        print("Hundred", end=" ")
+        num = num % 100 
+    
+    # 3. Handle Tens/Teens/Ones
+    if num >= 20:
+        tens(num // 10)
+        ones(num % 10)
+    elif num >= 10:
+        teens(num)
+    else:
+        ones(num)
+
+print() # Number Conversion
