@@ -1,0 +1,27 @@
+name = str ("Nikki Garcia")
+print (name)
+
+weight = int ("45")
+print (weight)
+
+loveMingyu = bool ("True")
+print (loveMingyu)
+
+measurement = float ("45.5")
+print (measurement)
+
+class Profile:
+   name = str ("Nikki Garcia")
+   age = str ("19")
+   address = str ("Lubao, Pampanga")
+   favcolor = str ("Purple")
+   print (" My name " + name + ". I am " + age + " years of age. I am from " + address + ". And my favorite color is " + favcolor + ".") 
+ 
+class Profile:
+    name = input ("Enter your name: ")
+    age = input ("How old are you?: ")
+    address = input ("Where do you live?: ")
+    color = input ("Your favorite color?: ")
+    print ( "I am " + name + " Im " + age + " i live in " + address + " My favorite color is " + color + ".")
+    
+    
